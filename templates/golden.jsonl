@@ -1,0 +1,4 @@
+{"id": "q001", "type": "synthesis", "question": "這個單元歷年最常見的迷思概念有哪些？", "answer": "<標準答案摘要>", "chunks": ["src-2025-exam-1#c012", "src-2024-exam-2#c033"]}
+{"id": "q002", "type": "fact", "question": "某物種首次在臺灣記錄是哪一年？", "answer": "<年份>", "chunks": ["src-2023-survey#c007"]}
+{"id": "q003", "type": "filtered", "question": "2021 年後的研究用過哪些葉綠素測定方法？", "filter": {"year": ">=2021"}, "answer": "<方法清單>", "chunks": ["src-2022-report-a#c021"]}
+{"id": "q004", "type": "no_answer", "question": "資料庫中沒有涵蓋的問題範例", "answer": "資料不足", "chunks": []}

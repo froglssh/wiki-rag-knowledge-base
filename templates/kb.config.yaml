@@ -1,0 +1,21 @@
+# kb.config.yaml — Optimizer 只改這裡，不改程式
+chunk:
+  max_chars: 800          # 過長切塊的上限
+  overlap: 0.15           # 固定長度切時的重疊比例
+  split_by: [heading, qa_turn, item]   # 優先依標題／一輪問答／一題切
+retrieval:
+  candidates: 30          # 海選數
+  bm25_weight: 0.5        # 關鍵字權重，其餘為語意
+  top_k: 5                # 送進小抄的塊數
+  min_score: 0.35         # 最高分低於此值回「資料不足」
+models:
+  embedding: <你選的嵌入模型>
+  cleaner: <便宜小模型>
+  reranker: <重排模型或 llm>
+storage:
+  backend: sqlite         # grep | sqlite | postgres
+  path: index/kb.sqlite
+access:
+  default: internal       # public | internal | private
+writeback: ask            # ask | auto：好答案是否自動存成 syntheses/
+lock_ttl_hours: 2
